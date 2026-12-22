@@ -1,0 +1,4 @@
+Date: 11-12-2026 21:45:22 | ID: 101 | Medicine: Paracetamol | Quantity: 1 | Unit Price: 25.50 | Total: 25.50
+Date: 11-12-2026 23:31:18 | ID: 103 | Medicine: VitaminC | Quantity: 2 | Unit Price: 5.00 | Total: 10.00
+Date: 11-12-2026 23:35:14 | ID: 103 | Medicine: VitaminC | Quantity: 2 | Unit Price: 5.00 | Total: 10.00
+Date: 11-12-2026 23:49:05 | ID: 103 | Medicine: VitaminC | Quantity: 1 | Unit Price: 5.00 | Total: 5.00
